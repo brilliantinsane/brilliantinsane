@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**brilliantinsane/brilliantinsane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey ya! I'm Brilliant Insane 🙋🏻‍♂️
 
-Here are some ideas to get you started:
+**Just a regular, everyday, normal developer. Currently working full-time as a FullStack Software Engineer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build open-source tools, multi-tenant starter kits, and reusable app foundations.
+
+The goal is simple: fewer boring setup decisions, better defaults, and more time spent building the actual product.
+
+[![X Follow](https://www.shieldcn.dev/x/follow/brill_insane.svg?variant=branded&size=sm)](https://x.com/brill_insane)
+
+</div>
+
+---
